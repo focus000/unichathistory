@@ -1,5 +1,7 @@
 # UniChatHistory
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)
+
 A desktop app that imports, archives, and browses chat history from **Claude.ai**, **ChatGPT**, and **Google Gemini** in one place. UI mirrors the Claude app: a conversation sidebar on the left and messages on the right, with user messages in bubbles and assistant messages rendered as Markdown.
 
 ## Features
@@ -115,4 +117,4 @@ Not yet implemented — tracked here for later.
 
 ## License
 
-MIT.
+MITNC-1.0 (`LICENSE`).
